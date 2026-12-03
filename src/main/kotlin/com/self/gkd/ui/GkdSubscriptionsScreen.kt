@@ -393,8 +393,9 @@ private fun AddSubscriptionDialog(
 }
 
 private val SubscriptionPresets = listOf(
-    "AIsouler 订阅" to "https://registry.npmmirror.com/@aisouler/gkd_subscription/latest/files/dist/AIsouler_gkd.json5",
-    "Adpro 订阅" to "https://registry.npmmirror.com/@adpro/gkd_subscription/latest/files/dist/Adpro_gkd.json5",
+    "id667 订阅" to "https://gkd-subscription-667.pages.dev/gkd.json5",
+    "甘霖订阅" to "https://registry.npmmirror.com/@ganlinte/gkd-subscription/latest/files/dist/ganlin_gkd.json5",
+    "奥怪订阅" to "https://raw.githubusercontent.com/aoguai/subscription/custom/dist/aoguai_gkd.json5",
 )
 
 private sealed interface RuleListRow {
